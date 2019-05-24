@@ -1,38 +1,38 @@
 O Projeto está em desenvolvimento e boa parte ainda será disponibilizado, portanto irá conter ajuste na Arquitetura dos Projetos. O Objetivo é ter uma arquitetura completa nesta solução.
 
-Projeto Douglas:
+**Projeto Douglas:**
 * Interface com o usuário (Front-End). 
 * Utilizado: CSHTML, CSS e JavaScript.
 * Cada tipo será separado, sendo assim chamado via importação.
 * Não será utilizado Back-End nesse projeto, todo JavaScript será apontado (Rest) ao Projeto DouglasAPI.
 
-Projeto DouglasAPI:
+**Projeto DouglasAPI:**
 * Utilização do Swagger (Documentação de APIs).
 * Será utilizado Injeção de Dependência utilizando do Design Pattern: UnitOfwork > Projeto DouglasInfra (Talvez não será separado em outro Projeto, por uma outra forma de utilizar o UnitOfWork).
 * Não será utilizado Entity FrameWork Core no Projeto e em nenhum outro.
 * Controller: Camada REST (Get, Post, Put, Delete).
 
-Projeto DouglasAgendador:
+**Projeto DouglasAgendador:**
 * Agendamentos para execuções de Rotinas.
 * Utilização do Hangfire.
 * Utilização do Contrab.
 
-Projeto DouglasBiblioteca:
+**Projeto DouglasBiblioteca:**
 * Services: Regra de Negócio.
 * Repository: Comunicação com Banco de Dados utilizando da Ferramenta Dapper.
 * Model: Modelo do Banco de Dados.
 * ViewModel ou ValueObjects: Modelo de Objeto para utilização interna da aplicação.
 
-Projeto DouglasComuns:
+**Projeto DouglasComuns:**
 * Métodos comuns que serão utilizados em várias partes do projeto.
 * Métodos de extensão.
 * Sistema de Envio de E-mail (em desenvolvimento).
 
-Projeto DouglasInfra:
+**Projeto DouglasInfra:**
 * Conexão com Banco de Dados SQLServer. A ideia posterior é utilizar mais de um BD.
 * Injeção de Dependência com UnitOfWork.
 
-Possíveis implantações nesta Solução:
+**Possíveis implantações nesta Solução:**
 * Criar Controle de Desenvolvimento, Homologação e Produção.
 * Criar Deploy com Jenkins.
 * Criar Avaliador de Código com SonarQube.
