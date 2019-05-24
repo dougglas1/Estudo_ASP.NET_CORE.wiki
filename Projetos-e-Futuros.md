@@ -1,10 +1,12 @@
 O Projeto está em desenvolvimento e boa parte ainda será disponibilizado, portanto irá conter ajuste na Arquitetura dos Projetos. O Objetivo é ter uma arquitetura completa nesta solução.
 
+
 **Projeto Douglas:**
 * Interface com o usuário (Front-End). 
 * Utilizado: CSHTML, CSS e JavaScript.
 * Cada tipo será separado, sendo assim chamado via importação.
 * Não será utilizado Back-End nesse projeto, todo JavaScript será apontado (Rest) ao Projeto DouglasAPI.
+
 
 **Projeto DouglasAPI:**
 * Utilização do Swagger (Documentação de APIs).
@@ -17,20 +19,24 @@ O Projeto está em desenvolvimento e boa parte ainda será disponibilizado, port
 * Utilização do Hangfire.
 * Utilização do Contrab.
 
+
 **Projeto DouglasBiblioteca:**
 * Services: Regra de Negócio.
 * Repository: Comunicação com Banco de Dados utilizando da Ferramenta Dapper.
 * Model: Modelo do Banco de Dados.
 * ViewModel ou ValueObjects: Modelo de Objeto para utilização interna da aplicação.
 
+
 **Projeto DouglasComuns:**
 * Métodos comuns que serão utilizados em várias partes do projeto.
 * Métodos de extensão.
 * Sistema de Envio de E-mail (em desenvolvimento).
 
+
 **Projeto DouglasInfra:**
 * Conexão com Banco de Dados SQLServer. A ideia posterior é utilizar mais de um BD.
 * Injeção de Dependência com UnitOfWork.
+
 
 **Possíveis implantações nesta Solução:**
 * Criar Controle de Desenvolvimento, Homologação e Produção.
@@ -44,5 +50,6 @@ O Projeto está em desenvolvimento e boa parte ainda será disponibilizado, port
 * Criar Aplicação para Android / Iphone com Xamarim.
 * Criar Projeto com Angular 7 (atual).
 * Entre outros.
+
 
 Mãos a Obra!!!
