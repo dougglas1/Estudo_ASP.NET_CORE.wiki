@@ -1,4 +1,4 @@
-O Projeto está em desenvolvimento e boa parte ainda será disponibilizado, portanto irá conter ajuste na Arquitetura dos Projetos. O Objetivo é ter uma arquitetura completa nesta solução.
+O Projeto está em desenvolvimento e boa parte ainda será disponibilizado, portanto irá conter ajuste na Arquitetura dos Projetos. O Objetivo do Projeto é estudar sobre Asp.Net Core e ter uma arquitetura completa nesta solução.
 
 
 **Projeto Douglas:**
