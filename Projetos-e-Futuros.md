@@ -44,6 +44,7 @@ O Projeto está em desenvolvimento e boa parte ainda será disponibilizado, port
 * Criar Avaliador de Código com SonarQube.
 * Criar Teste Automatizado (TDD) com xUnit, Jasmine e/ou E2E.
 * Criar Controle de Log com NLog, ElasticSearch e Kibana (avaliar).
+* Docker Swarm (provável) ou Kubernetes.
 * Criar / Disponibilizar Aplicação em Nuuvem.
 * Criar / Disponibilizar Banco de Dados em Nuuvem.
 * Utilização de outros Designs Patterns.
